@@ -5,4 +5,4 @@ I joined in the meeting to discuss the topic of project, how we will work on it.
 3. Doctor Appointment Booking System
 4. Airport Network Flight Scheduler
 5. Face Detection
-We all presented wonderful ideas and certain features we could include in our project. My ideas were a bit hard due to difficulty level , we decided that the Business Management System would be the best topic.
+ We all presented wonderful ideas and certain features we could include in our project. My ideas were a bit hard due to difficulty level , we decided that the Business Management System would be the best topic.
