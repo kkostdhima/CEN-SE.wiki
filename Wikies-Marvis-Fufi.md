@@ -1,6 +1,4 @@
 ### Week 1
-* 
-***
 I joined in the meeting to discuss the topic of project, how we will work on it. We spent a quite amount of time of thinking what would be the best for the company and their clients. We gave our opinions and I talked about my ideas which were;
 1. Software Piracy Protection System
 2. Improved Data Leakage Detection
