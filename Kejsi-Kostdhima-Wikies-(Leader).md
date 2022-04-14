@@ -1,4 +1,4 @@
-### Week 2
+## Week 2
 * The main discussion of the week was the functionality of our program.
 * As a task from last week i assigned to each member to do a research for existing implementations for the functionalities disscused on the previous week.
 * We participated on the second group meeting where we also talked to the manager of the company we are working with, and each member as described explained the idea they wanted to implement and asked him if they need anything else specifically. Although we presented many ideas the manager took into consideration only 4 of them and requested some specific other features.
