@@ -1,14 +1,15 @@
-### Week 1
-I attended the group meeting to discuss about the project topic. We each presented our ideas and decided on the topic that all of us were going to work to. I suggested some topics but in the end we choose another one . The topics i suggested are :
-
-1.Fingerprint-based ATM system
-2.Social media app
-3.Weather Forecasting System
-4.AI Shopping system
-
-Week 2 
+### Week 2 
 The assignment assigned for this week turned into join with the company’s staff, talk and look for present implementations. We requested them to tell us, what functions might be extra handy and beneficial for the quality of their company. Some of the functions they told us are listed below : 
 
 1. Sales - A function that keeps track of sales that are done through out the year .
 2. Costumer Support - A function that help the employes connect with costumers and fulfill their needs .
 3. Project Management - An easy tool to help the employes do their work and krep track of their projects .
+
+### Week 1
+I attended the group meeting to discuss about the project topic. We each presented our ideas and decided on the topic that all of us were going to work to. I suggested some topics but in the end we choose another one . The topics i suggested are :
+
+1. Fingerprint-based ATM system
+2. Social media app
+3. Weather Forecasting System
+4. AI Shopping system
+
