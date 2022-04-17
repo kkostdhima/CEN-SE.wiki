@@ -10,6 +10,6 @@ I attended the group's meeting to discuss about the project's topic. We each pre
 ### Week 2
  This week's objective was to join a live meeting with the company's staff and search for existing implementations. We discussed about what features would be more beneficial to this type of business. Some of the ideas I shared were:
 
-1.Project Controls - The function responsible for supporting Project Management in a number of activities including planning, estimating, scheduling, budgeting, forecasting, and performance measurement, evaluation and correction. 
-2.Risk Management - The function responsible  in defining and recommending mitigations for all significant project risks.
-3.Quality Management - The function responsible in developing and executing Quality Assurance and Quality Control measures across all phases of the project and spanning all function.  Most Quality Control measures are executed by the discipline functions and audited by the Quality function.
+1. Project Controls - The function responsible for supporting Project Management in a number of activities including planning, estimating, scheduling, budgeting, forecasting, and performance measurement, evaluation and correction. 
+2. Risk Management - The function responsible  in defining and recommending mitigations for all significant project risks.
+3. Quality Management - The function responsible in developing and executing Quality Assurance and Quality Control measures across all phases of the project and spanning all function.  Most Quality Control measures are executed by the discipline functions and audited by the Quality function.
