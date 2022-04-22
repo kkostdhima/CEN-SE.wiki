@@ -1,3 +1,12 @@
+## Week 3
+* My task for this week as a leader was to create a general idea about use cases of this program so i made a UC diagram since it is really important to show graphically how does it work between users.
+* We concluded the idea in many ways so to start i assigned to the group to begin with the frontend.
+* I assigned the tasks as follows:
+1. Log In- Bashkim & Estia
+2. Sign Up- Me & Gersiol
+3. Home - Deivi & Marvis
+* After that the members had to search for existing similar pages than to edit the code to make it functional to our needs.
+* The frontend is what the user sees so it must be simple to use and also designed nice.
 ## Week 2
 * The main discussion of the week was the functionality of our program.
 * As a task from last week i assigned to each member to do a research for existing implementations for the functionalities disscused on the previous week.
