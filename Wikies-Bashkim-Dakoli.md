@@ -1,3 +1,14 @@
+### Week 3
+ Me and teammate Estia were given the task to create a log in page. We met live and searched for some log in templates. 
+We worked on the 
+1. appearance
+2. colors  
+3. log in terms  
+4. positions 
+using html5 and CSS. Log in consists on username, password , forget password, login button and also a sign up button just in case unemployed didn't sign up. 
+
+
+
 ### Week2
  We had a live meeting with the staff where we visited the place and also had a discussion with our team. The main topics were the features needed for that type of business. After the discussion we made with the manager some of my ideas were:
 1) Encryption- To protect sensitive data of the company.
