@@ -1,3 +1,13 @@
+### Week 3 
+The assignment for this week was to create a Home Page for the Web Application . The Home Page is an important step for every website which will be opened after the employers sign in on their accounts which they have created . When the Home Page is opened there the user may navigate through the different categories and functions that are available through the website . At the Home Page there will be different gadgets for example : 
+- a gadget that show notifications like days off 
+- a panel which show the employers role on the company 
+- etc
+
+
+
+
+
 ### Week 2 
 The assignment assigned for this week turned into join with the company’s staff, talk and look for present implementations. We requested them to tell us, what functions might be extra handy and beneficial for the quality of their company. Some of the functions they told us are listed below : 
 
