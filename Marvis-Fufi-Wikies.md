@@ -21,4 +21,6 @@ It would be a great feature and extremely beneficial for them. I searched for ex
 For this week, our leader assigned me with my team mate Deivi to work on the Homepage of our program.
 
 * Deivi and I discussed about several important elements of homepage like structure, supporting images, headlines, design and its layout ect. 
-* We did our research on internet by watching best options and features of homepage to offer to the company. * We watched several videos on different homepages created by highly advanced and well-known software engineers, in order to visualize and have an idea of its appearance, design ect.
+* We did our research on internet by watching best options and features of homepage to offer to the company. 
+
+* We watched several videos on different homepages created by highly advanced and well-known software engineers, in order to visualize and have an idea of its appearance, design ect.
