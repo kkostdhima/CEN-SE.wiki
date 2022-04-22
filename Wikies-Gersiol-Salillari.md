@@ -11,3 +11,9 @@ We asked them to show us and explain some functions which are beneficial for the
 Some of the functions are:
 1. Project Management - An easy tool to help the employes do their work and krep track of their projects .
 2. Sales - A function that keeps track of sales that are done through out the year .
+### Week 3
+* Our task for this week was to create the sign up page.
+* I had a meeting with our leader because she divided the group into three smalls groups and my partner was kejsi, after a discussion we decided to find a template for the sign up and then edit it to our needs and also company needs.
+* For the sign up it is required to add email,phone number,name and surname,salary,work hours,working position and adress.
+* To conclude we add log in button after the sign up.
+* Now we will work all together to make the design similar and easy to use.
