@@ -1,6 +1,7 @@
 ## Week 4
 * Based on last week's tasks i saw that it was needed more time to work on the frontend but also on the diagrams needed.
-* Last week i worked with Use Cases and this week i will work with Activity Diagrams meanwhile i assigned to the group to create/find and edit some frontend pages as shown below and also divided them into 3 smaller groups :
+* Last week i worked with Use Cases so this week i will work with Activity Diagrams .
+* Meanwhile i assigned to the group to create/find and edit some frontend pages as shown below and also divided them into 3 smaller groups :
 1. Finance page- Estia & Gersiol
 2. Inventory page- Me & Bashkim
 3. Transport page- Deivi & Marvis
