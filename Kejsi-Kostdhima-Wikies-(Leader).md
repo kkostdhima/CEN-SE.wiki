@@ -1,5 +1,12 @@
+## Week 4
+* Based on last week's tasks i saw that it was needed more time to work on the frontend but also on the diagrams needed.
+* Last week i worked with Use Cases and this week i will work with Activity Diagrams meanwhile i assigned to the group to create/find and edit some frontend pages as shown below and also divided them into 3 smaller groups :
+1. Finance page- Estia & Gersiol
+2. Inventory page- Me & Bashkim
+3. Transport page- Deivi & Marvis
+* I hope this week will conclude the frontend part of our Web app and will help us fill more requirements and diagrams based on our work. Next step on our agenda is ERD diagrams and beginning to make  our web page functional not only visible.
 ## Week 3
-* My task for this week as a leader was to create a general idea about use cases of this program so i made a UC diagram since it is really important to show graphically how does it work between users.
+* My task for this week as a leader was to create a general idea about use cases of this program so i made a UC diagram since it is really important to show graphically how does it work between users. We discussed about the use cases and activity diagrams and came up with a draft on which would be the users activities and facilities, and also the use cases for each user.
 * We concluded the idea in many ways so to start i assigned to the group to begin with the frontend.
 * I assigned the tasks as follows:
 1. Log In- Bashkim & Estia
