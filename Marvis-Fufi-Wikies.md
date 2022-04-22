@@ -1,11 +1,10 @@
-### Week 1
-I joined in the meeting to discuss the topic of project, how we will work on it. We spent a quite amount of time of thinking what would be the best for the company and their clients. We gave our opinions and I talked about my ideas which were;
-1. Software Piracy Protection System
-2. Improved Data Leakage Detection
-3. Doctor Appointment Booking System
-4. Airport Network Flight Scheduler
-5. Face Detection
-* We all presented wonderful ideas and certain features we could include in our project. My ideas were a bit hard due to difficulty level , we decided that the Business Management System would be the best topic.
+### Week 3
+For this week, our leader assigned me with my team mate Deivi to work on the Homepage of our program.
+
+* Deivi and I discussed about several important elements of homepage like structure, supporting images, headlines, design and its layout, navigation gadgets ect. 
+* We did our research on internet by watching best options and features of homepage to offer to the company. 
+
+* We watched several videos on different homepages created by highly advanced and well-known software engineers, in order to visualize and have an idea of its appearance, design ect.
 
 ### Week 2
 
@@ -17,10 +16,11 @@ The task assigned for this week was to meet the company’s staff, communicate a
 
 It would be a great feature and extremely beneficial for them. I searched for existing implementations of these features employees described to me.
 
-### Week 3
-For this week, our leader assigned me with my team mate Deivi to work on the Homepage of our program.
-
-* Deivi and I discussed about several important elements of homepage like structure, supporting images, headlines, design and its layout, navigation gadgets ect. 
-* We did our research on internet by watching best options and features of homepage to offer to the company. 
-
-* We watched several videos on different homepages created by highly advanced and well-known software engineers, in order to visualize and have an idea of its appearance, design ect.
+### Week 1
+I joined in the meeting to discuss the topic of project, how we will work on it. We spent a quite amount of time of thinking what would be the best for the company and their clients. We gave our opinions and I talked about my ideas which were;
+1. Software Piracy Protection System
+2. Improved Data Leakage Detection
+3. Doctor Appointment Booking System
+4. Airport Network Flight Scheduler
+5. Face Detection
+* We all presented wonderful ideas and certain features we could include in our project. My ideas were a bit hard due to difficulty level , we decided that the Business Management System would be the best topic.
