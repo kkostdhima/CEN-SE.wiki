@@ -15,7 +15,7 @@ I attended the group's meeting to discuss about the project's topic. We each pre
 3. Quality Management - The function responsible in developing and executing Quality Assurance and Quality Control measures across all phases of the project and spanning all function.  Most Quality Control measures are executed by the discipline functions and audited by the Quality function.
 
 ### Week 3
-Me and teammate Estia were given the task to create a log in page. We met live and searched for some log in templates. 
+Me and teammate Bashkim were given the task to create a log in page. We met live and searched for some log in templates. 
 We worked on the
  1. appearance
  2. colors
