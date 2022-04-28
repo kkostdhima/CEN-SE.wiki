@@ -25,6 +25,7 @@ B. They can create sell reports and update products.
 A. Employees of this department receive notifications given from manager
 
 B. Can choose any automobile needed and furthermore  can access engine infos.
+
 After, both types Users and Manager can log out their accounts.
 
 ### Week 3
