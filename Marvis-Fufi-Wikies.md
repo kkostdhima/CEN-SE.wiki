@@ -1,3 +1,25 @@
+### Week 4
+Me and my teammate Deivi were assigned by our leader to work on UML-3 Diagrams( Deployment and Component Diagrams). I read lectures, and view several videos on diagrams, so I could learn and understand better. I worked on deployment diagram which through that I can illustrate the hardware and software of system.
+It all starts with logging in the system. **Manager** who supervise has a specific account while **Users** who are the company’s employees can log in their own accounts they registered.
+**Register** which is an option for any new employee who starts working in the company.
+Manager and User has different features, functions on their system. 
+Manager can do several things such as check Balance, give notification , edit employee info, disable user.
+Users are separated on different departments based on their work status such as
+
+1. _**Finance**_ 
+A. The users can check balance (and they can update the balance) 
+
+B. They can analyze profits (and it create reports of the profit, balance). The manager has can check balance too since its important to take notes every time it can be updated by the users.
+
+2. _**Inventory**_
+A. Users can create products.
+B. They can create sell reports and update products.
+
+3. **_Transport_**
+A. Employees of this department receive notifications given from manager
+B. Can choose any automobile needed and furthermore  can access engine infos.
+After, both types Users and Manager can log out their accounts.
+
 ### Week 3
 For this week, our leader assigned me with my team mate Deivi to work on the Homepage of our program.
 
