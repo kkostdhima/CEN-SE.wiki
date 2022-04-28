@@ -5,7 +5,9 @@
 1. Finance page- Estia & Gersiol
 2. Inventory page- Me & Bashkim
 3. Transport page- Deivi & Marvis
-* I hope this week will conclude the frontend part of our Web app and will help us fill more requirements and diagrams based on our work. Next step on our agenda is ERD diagrams and beginning to make  our web page functional not only visible.
+* I hope this week will conclude the frontend part of our Web app and will help us fill more requirements and diagrams based on our work. Next step on our agenda is UML diagrams and beginning to make  our web page functional not only visible.
+* Also an important thing we worked on this week were the UML diagrams witch were assigned to each and every member based on the slides in stud-proj i divided my team mates to work by two , read the slides and try to create the diagrams assigned .
+* My task was to build an activity diagram and also check everyone's work when they finish before uploading in github.
 ## Week 3
 * My task for this week as a leader was to create a general idea about use cases of this program so i made a UC diagram since it is really important to show graphically how does it work between users. We discussed about the use cases and activity diagrams and came up with a draft on which would be the users activities and facilities, and also the use cases for each user.
 * We concluded the idea in many ways so to start i assigned to the group to begin with the frontend.
