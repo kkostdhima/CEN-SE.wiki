@@ -1,3 +1,19 @@
+### Week 4
+Me and my teammate Estia were assigned by our leader Kejsi to work on Lecture-UML2(Class, Object, Sequence, Collaboration and State Diagram).
+I have read the slides and watched videos and examples to understand better the lesson. I worked on Class, Object and sequence. 
+
+1. Classes Diagrams - Class diagrams are widely used to describe the types of objects in a system and their relationships. 
+   Three types of class Diagrams are 1- Conceptual  2- Specification 3- Implementation. 
+
+2. Object Diagrams - Representation of the relationships between the classes. 
+
+3. Sequence Diagrams - The primary element involved in a sequence diagram is an Object—an instance of a class. A Sequence diagram consists of                  sequences of interaction among different objects over a period of time. An object is represented by a named rectangle.  
+
+ * I'm currently working on these diagrams and hope to finish before next week assignments, after that I will send them to our leader for confirmation than upload in Github.
+
+
+
+
 ### Week 3
  Me and teammate Estia were given the task to create a log in page. We met live and searched for some log in templates. 
 We worked on the 
