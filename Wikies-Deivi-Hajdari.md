@@ -1,3 +1,12 @@
+### Week 4 
+The assignment for this week by our leader was to cooperate with my teammate Marvis and work on UML-3 Diagrams( Deployment and Component Diagrams).
+I read the lectures and watched several videos for the diagrams so i could grasp the needed knowledge for the assignment . I worked on the component diagram which helps us describe the organization and wiring of the physical components in a system.
+I am currently working on it and waiting to give it the final touch so i can finish my assignment by the end of this week .
+
+
+
+
+
 ### Week 3 
 The assignment for this week was to create a Home Page for the Web Application . The Home Page is an important step for every website which will be opened after the employers sign in on their accounts which they have created . When the Home Page is opened there the user may navigate through the different categories and functions that are available through the website . At the Home Page there will be different gadgets for example : 
 - a gadget that show notifications like days off 
