@@ -17,3 +17,7 @@ Some of the functions are:
 * For the sign up it is required to add email,phone number,name and surname,salary,work hours,working position and adress.
 * To conclude we add log in button after the sign up.
 * Now we will work all together to make the design similar and easy to use.
+### Week 4
+* This week we divided into smaller groups me and my teamnmate Kejsi were assigned in Use case and Activity diagrams.
+* I have read the slides UML1 and we constructed the Use case and Activity diagrams then uploaded on GitHub.
+* I understood that diagrams are an important part for the presentation of our project and also for letting the user understand better the functionalities and also the tasks they should commit in our webpage.
