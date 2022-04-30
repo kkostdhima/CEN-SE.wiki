@@ -1,3 +1,11 @@
+## Week 5
+* Our project is not progressing the way it should because some tasks are not completed by our team members and it has created a delay concerning all our activity. 
+* Nothing should be skipped because it can affect other's work. So, the only thing i could do was to slow down a bit.
+* The task i assigned for this week was the construction of DFD and ERD diagrams.
+* An Entity Relationship (ERD) Diagram is a type of flowchart that illustrates how “entities” such as people, objects or concepts relate to each other within a system.
+* In comparison to ERD a data flow diagram (DFD) maps out the flow of information for any process or system. The visual representation makes it a good communication tool between User and System designer.
+* Meanwhile, this is the third week we are working with frontend so by the end of this week everyone should present their work to me and at least create a demo about how our website looks.
+* If all goes well and everyone does their job we can proceed by creating the database and some functions.
 ## Week 4
 * Based on last week's tasks i saw that it was needed more time to work on the frontend but also on the diagrams needed.
 * Last week i worked with Use Cases so this week i will work with Activity Diagrams .
