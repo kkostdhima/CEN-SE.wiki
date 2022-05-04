@@ -1,21 +1,9 @@
 ### Week 4
 Me and Bashkim were assigned  to work on Lecture-UML2(Class, Object, Sequence, Collaboration and State Diagram).I've watched videos and worked on examples to better understand the lesson. I worked on Collaboration and State Diagram.
 
-1.Collaboration Diagram - is an illustration of the relationships and interactions among software objects in the Unified Modeling Language (UML). The four major components of a collaboration diagram are:
-a. Objects 
-b. Actors 
-c. Links
-d. Messages 
+1.Collaboration Diagram - is an illustration of the relationships and interactions among software objects in the Unified Modeling Language (UML). The four major components of a collaboration diagram are: a. Objects  b. Actors  c. Links  d. Messages 
 
-2. State Diagram - is used to represent the condition of the system or part of the system at finite instances of time. The basic components of a statechart diagram  are:
-a. Initial state
-b. Transition 
-c. State
-d. Fork
-e. Join
-f. Self transition
-g. Composite state
-h. Final state
+2. State Diagram - is used to represent the condition of the system or part of the system at finite instances of time. The basic components of a statechart diagram  are: a. Initial state  b. Transition   c. State  d. Fork  e. Join  f. Self transition  g. Composite state  h. Final state
 
 
 ### Week 3
