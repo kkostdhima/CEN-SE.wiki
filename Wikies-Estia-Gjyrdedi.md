@@ -1,10 +1,11 @@
-### Week 1
-I attended the group's meeting to discuss about the project's topic. We each presented our ideas. The topics I suggested were:
-1. AI shopping app
-2. Social media app
-3. Learning management system
-
-* After we all finished sharing our opinions, we decided that Business Management System was the best option to work on.
+### Week 3
+Me and teammate Bashkim were given the task to create a log in page. We met live and searched for some log in templates. 
+We worked on the
+ 1. appearance
+ 2. colors
+ 3. log in terms
+ 4. positions 
+using html5 and CSS. Log in consists on username, password , forget password, login button and also a sign up button just in case unemployed didn't sign up.
 
 
 ### Week 2
@@ -14,11 +15,13 @@ I attended the group's meeting to discuss about the project's topic. We each pre
 2. Risk Management - The function responsible  in defining and recommending mitigations for all significant project risks.
 3. Quality Management - The function responsible in developing and executing Quality Assurance and Quality Control measures across all phases of the project and spanning all function.  Most Quality Control measures are executed by the discipline functions and audited by the Quality function.
 
-### Week 3
-Me and teammate Bashkim were given the task to create a log in page. We met live and searched for some log in templates. 
-We worked on the
- 1. appearance
- 2. colors
- 3. log in terms
- 4. positions 
-using html5 and CSS. Log in consists on username, password , forget password, login button and also a sign up button just in case unemployed didn't sign up.
+
+### Week 1
+I attended the group's meeting to discuss about the project's topic. We each presented our ideas. The topics I suggested were:
+1. AI shopping app
+2. Social media app
+3. Learning management system
+
+* After we all finished sharing our opinions, we decided that Business Management System was the best option to work on.
+
+
