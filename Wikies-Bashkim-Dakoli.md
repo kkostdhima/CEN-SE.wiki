@@ -1,4 +1,11 @@
 ### Week 5
+Since ER diagram is an important part of our project and defines how our data is organized i was assigned to work with our leader on creating an ERD.
+We took care of entities, attributes and relationships to make it suitable to our business description.
+After finishing this task we uploaded on Github.
+The next thing i did was to give all my work on front end to the other team assigned to make a demo.
+
+
+
 ### Week 4
 Me and my teammate Estia were assigned by our leader Kejsi to work on Lecture-UML2(Class, Object, Sequence, Collaboration and State Diagram).
 I have read the slides and watched videos and examples to understand better the lesson. I worked on Class, Object and sequence. 
