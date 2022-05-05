@@ -1,3 +1,8 @@
+### Week 5
+Our leader assigned me and my teammate Deivi to work on DFD diagram this week. DFD (data flow diagram) shows how information flows through a process or system. After doing my researches and learning about DFD , I started using Visual Paradigm Enterprise, an application that helps you in creating the DFD diagram. Later on I could pinpoint the website data relations through each entity by examining how the data spread and was amended across several webpages.
+
+
+
 ### Week 4
 Me and Bashkim were assigned  to work on Lecture-UML2(Class, Object, Sequence, Collaboration and State Diagram).I've watched videos and worked on examples to better understand the lesson. I worked on Collaboration and State Diagram.
 
