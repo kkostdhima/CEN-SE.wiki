@@ -1,3 +1,8 @@
+### Week 5
+* In this week meeting we talked about the construction of DFD and ERD diagrams.
+* In this week division of groups I was assigned to work with Marvis and our task was to create a demo for our website.
+* We created a pretty basic website demo where we put the log in and sign up buttons, the name of the company and also a little information about our company.
+* Later on we could modify the website based on our requirments.
 ### Week 4
 * This week we divided into smaller groups me and my teamnmate Kejsi were assigned in Use case and Activity diagrams.
 * I have read the slides UML1 and we constructed the Use case and Activity diagrams then uploaded on GitHub.
