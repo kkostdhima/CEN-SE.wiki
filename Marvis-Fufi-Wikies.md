@@ -1,3 +1,10 @@
+### Week 5
+* During this week’s meeting,our leader assigned me to work with my team mate Gersiol. Our task was to  create the website demo.
+* We chose to do something simple and easy to work on. On the background, we put the logo of the company as an idea along with the button whose options are _Log in_ and _Sign Up_. 
+* We created other features such as a button for news, trending products ect.
+* Later, we will improve the website with features based on requirements.
+
+
 ### Week 4
 Me and my teammate Deivi were assigned by our leader to work on UML-3 Diagrams( Deployment and Component Diagrams). I read lectures, and view several videos on diagrams, so I could learn and understand better. I worked on deployment diagram which through that I can illustrate the hardware and software of system.
 
