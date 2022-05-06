@@ -1,5 +1,5 @@
 ### Week 5
-During this week’s meeting, we talked about ERD and DFD diagrams structure. Next our leader assigned me to work with my team mate Gersiol. Our task was to  create the website demo.
+During this week’s meeting, we talked about ERD and DFD diagrams construction. Next our leader assigned me to work with my team mate Gersiol. Our task was to  create the website demo.
 * We chose to do something simple and easy to work on. On the background, we put the logo of the company as an idea along with the button whose options are _Log in_ and _Sign Up_. 
 * We created other features such as a button for news, trending products ect.
 * Later, we will improve the website with features based on requirements.
