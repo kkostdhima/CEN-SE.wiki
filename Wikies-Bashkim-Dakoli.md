@@ -1,3 +1,7 @@
+### Week 6
+For this week our leader assigned us to finish the unfinished tasks from last week so I had to give the final touch to the diagrams I was working before also working on parallel with the front end.
+
+
 ### Week 5
 Since ER diagram is an important part of our project and defines how our data is organized i was assigned to work with our leader on creating an ERD.
 We took care of entities, attributes and relationships to make it suitable to our business description.
