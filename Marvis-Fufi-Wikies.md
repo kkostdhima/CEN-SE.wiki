@@ -1,7 +1,9 @@
 ### Week 6
-* This week, we decided to work on some unfinished tasks since we had midterms.
+This week, we decided to work on some unfinished tasks since we were busy on midterms. 
 * I worked on the UML-3, specifically on component diagram which was quite complex.
 * By reading the lections, watching several tutorials to understand better the logic and how to draw the component diagram, I did it.
+* It is important to check up our work and see if there is something wrong or missing. Minor inconveniences or issues may turn into huge problems in future.
+
 
 ### Week 5
 During this week’s meeting, we talked about ERD and DFD diagrams construction. Next our leader assigned me to work with my team mate Gersiol. Our task was to  create the website demo.
