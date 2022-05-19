@@ -1,6 +1,7 @@
 ### Week 6
-For this week our leader assigned us to finish the unfinished tasks from last week so I had to give the final touch to the diagrams I was working before also working on parallel with the front end.
-
+* For this week our leader assigned us to finish the unfinished tasks from last week so I had to give the final touch to the diagrams I was working before also working on parallel with the front end.
+* For some of the diagrams i needed some client confrontation to clean some things up according to the way they want the system to work.
+* Also this conversation helped me to fill some functional requirements from the requirements document , these updates were approved by our leader Kejsi and uploaded on Github.
 
 ### Week 5
 Since ER diagram is an important part of our project and defines how our data is organized i was assigned to work with our leader on creating an ERD.
