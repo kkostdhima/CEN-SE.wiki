@@ -1,3 +1,9 @@
+## Week 6
+* Since we decided to not work for the project the week of the midterms we continued this week by taking a step back to review the unfinished work before moving to new tasks so we uploaded some diagrams.
+* Another update on our project is the demo on the look of the website's first page concerning the login/signup.
+* For this week i organized the group to focus only on the unfinished work because the accumulation of missing small tasks can be a big problem on the future.
+* The organization of work in our project is a mix between waterfall and prototyping so in other words some kind of evolutionary methodology.
+* After every step we talk to the client for advice, clarification and new client requirements. Until now the company is showing great interest in our soon to be product.
 ## Week 5
 * Our project is not progressing the way it should because some tasks are not completed by our team members and it has created a delay concerning all our activity. 
 * Nothing should be skipped because it can affect other's work. So, the only thing i could do was to slow down a bit.
