@@ -1,3 +1,6 @@
+### Week 6
+This week we worked with some unfinished tasks because of the midterms.
+I helped Kejsi with reviewing the diagrams we were assigned and also we reviewed the demo look of the log in sign up page with Marvis.
 ### Week 5
 * In this week meeting we talked about the construction of DFD and ERD diagrams.
 * In this week division of groups I was assigned to work with Marvis and our task was to create a demo for our website.
