@@ -1,3 +1,6 @@
+### Week 6
+This week i reviewed some diagrams and did some unfinished jobs that had beeen left out because of the Midterm Exams .
+
 ### Week 5 
 The assignment for this week by our leader Kejsi was to build a DFD diagram with my teammate Estia . A data flow diagram (DFD) maps out the flow of information for any process or system . After watching several tutorials and learn more about DFD i downloaded an application named Visual Paradigm Enterprise which would help me build my DFD diagram . After that i looked on how the website data circulated and was modified through out different webpages and was able to pinpoint the data relations through each entity , then i finished my task for the week.
 
