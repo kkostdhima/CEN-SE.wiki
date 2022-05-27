@@ -1,5 +1,6 @@
 ## Week 7
-* As mentioned on the previous weeks we have been working on frontend development as devided previously we uploaded a demo on week 5 and we have a lot to work on.
+* As mentioned on the previous weeks we have been working on frontend development as divided previously we uploaded a demo on week 5 and we have a lot to work ongoing.
+* Since i organized the group to have several tasks for each person we will upload when the work is done.
 ## Week 6
 * Since we decided to not work for the project the week of the midterms we continued this week by taking a step back to review the unfinished work before moving to new tasks so we uploaded some diagrams.
 * Another update on our project is the demo on the look of the website's first page concerning the login/signup.
