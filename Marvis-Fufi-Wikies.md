@@ -1,3 +1,9 @@
+### Week 7
+For this week, our leader assigned us to work on frontend.
+Based on week 5, we created a demo for our project but it still needs a lot of work to do.
+We started learning and helping each-other since some of us do not have the appropriate web-development skills.
+So, we did some examples and watched several videos in order to advance more in it.
+
 ### Week 6
 This week, we decided to work on some unfinished tasks since we were busy on midterms. 
 * I worked on the UML-3, specifically on component diagram which was quite complex.
