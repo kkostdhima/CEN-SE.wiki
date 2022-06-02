@@ -1,3 +1,14 @@
+## Week 8
+* Due to my leader position i need to motivate the team and aim to increase collaboration and cooperation.
+* To achieve that this week i tried to keep an Open Paradigm.
+* This methodology seems to me as the best choice for the moment. Open Paradigm's purpose is to let everyone choose their work.
+* Team diversity is a problem but also has a good aspect because someone can be more efficient in some tasks than in some others.
+* Analyzing the team i decided to do a meeting to let members know and decide the task they want to work in until our final product result.
+* The project now is devided into these points:
+1. Front-end
+2. Back-end 
+3. Database 
+* Hopefully this will bring up innovation and collaboration in our team.
 ## Week 7
 * As mentioned on the previous weeks we have been working on frontend development as divided previously we uploaded a demo on week 5 and we have a lot to work ongoing.
 *I organized the group to have several tasks for each person we will upload when the work is done.
