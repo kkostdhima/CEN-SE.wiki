@@ -1,7 +1,15 @@
+### Week 8
+In this week we had an online meeting to discuss  the work flow of our project .
+Our leader based on the situation decided to keep an open paradigm that means everyone gets to do the job we do best.
+I decided to contribute on back-end and database because i think this is what i can do best and be more efficient. 
+I am trying to complete all my tasks and hopefully we will have something functional by next week.
+Also i helped our leader to do the first 2 pages. I contributed by building the forms and she made the design.
+
 ### Week 7
 For this week our leader assigned us to work on the front-end.
 Due to lack of knowledge on that subject she decided to make some training in which i helped for better understanding.
 We encouraged the team and worked on some basic examples.
+
 
 ### Week 6
 * For this week our leader assigned us to finish the unfinished tasks from last week so I had to give the final touch to the diagrams I was working before also working on parallel with the front end.
