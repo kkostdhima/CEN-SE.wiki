@@ -1,3 +1,9 @@
+### Week 7 
+This week’s task assigned by our leader was to work on the front-end. We worked and helped each other to get a better understanding of the task at hand. 
+
+### Week 6
+This week , as it was the midterm week, our leader assigned us to take care of the unfinished diagrams. I worked on my part of diagrams and perfected them.
+
 ### Week 5
 Our leader assigned me and my teammate Deivi to work on DFD diagram this week. DFD (data flow diagram) shows how information flows through a process or system. After doing my researches and learning about DFD , I started using Visual Paradigm Enterprise, an application that helps you in creating the DFD diagram. Later on I could pinpoint the website data relations through each entity by examining how the data spread and was amended across several webpages.
 
