@@ -1,3 +1,6 @@
+### Week 9 
+Our leader assigned me to deal with the database. So based on the Erd diagram I created a database using Mysql and tried to fill some information on each entity to test the program later after my team mates finish with their work. Next step for me is connecting the database with the rest. I partly helped on our leader with the front-end too.
+
 ### Week 8
 In this week we had an online meeting to discuss  the work flow of our project .
 Our leader based on the situation decided to keep an open paradigm that means everyone gets to do the job we do best.
