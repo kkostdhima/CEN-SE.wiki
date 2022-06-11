@@ -16,7 +16,7 @@ Our leader assigned me and my teammate Deivi to work on DFD diagram this week. D
 
 
 ### Week 4
-Me and Bashkim were assigned  to work on Lecture-UML2(Class, Object, Sequence, Collaboration and State Diagram).I've watched videos and worked on examples to better understand the lesson. I worked on Collaboration and State Diagram.
+Me and Bashkim were assigned  to work on Lecture-UML2(Class, Object, Sequence, Collaboration and State Diagram).I've watched videos and worked on examples to better understand the lesson. I worked on the State Diagrams.
 
 1. Collaboration Diagram - is an illustration of the relationships and interactions among software objects in the Unified Modeling Language (UML). The four major components of a collaboration diagram are: a)Objects  b)Actors  c)Links  d)Messages
 
