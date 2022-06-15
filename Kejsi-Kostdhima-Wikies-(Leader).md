@@ -1,3 +1,46 @@
+## Week 9 
+* To conclude all we have done in this project i decided to create a wiki that includes all the tasks completed by the group. For further information and more a detailed description on the tasks done and not done please check my personal submission. 
+So, the tasks done from the beginning of the project until now sorted by the name of the team member including mine are:
+
+**Kejsi Kostdhima(Me)**
+1. Organization of the whole work.
+2. Requirements Specification Document.
+3. Use case diagram.
+4. 5 Activity Diagrams.
+5. Sequence Diagrams(all of them).
+6. Collaboration Diagrams (all).
+7. ER Diagram & Relational Schema.
+8. Log In/Sign Up Page (Frontend+Backend)
+9. Home Page 
+10. Report forms needed for other pages and connection between pages.
+11. Organized meetings and connection to the company.
+
+**Bashkim Dakoli**
+1. Requirement Specifications Document (Functional Requirements part)
+2. Swimlane Diagrams (all).
+3. Class Diagram.
+4. Object Diagram.
+5. Partly Help on frontend.
+6. Database code based on the ERD and RS.
+7. Regularly reporting his work adding wikies and participating in group meetings.
+8. Participated on meetings with the company.
+
+**Estia Gjyrdedi**
+1. State Diagrams(all)
+2. Contributed on the logical modeling of other diagrams like DFD.
+3. Inventory Page 
+4. Connection between inventory home page and forms designed for creating or reporting a product.
+5. Participated on design and idea consolidation.
+6. Regularly reporting her work adding wikies and participating in group meetings.
+7. Participated on meetings with the company.
+8. 
+
+**Deivi Hajdari**
+1. Data Flow Diagrams (all levels)
+2. Regularly reporting his work adding wikies and participating in group meetings.
+3. Participated on meetings with the company.
+
+
 ## Week 8
 * Due to my leader position i need to motivate the team and aim to increase collaboration and cooperation.
 * To achieve that this week i tried to keep an Open Paradigm.
