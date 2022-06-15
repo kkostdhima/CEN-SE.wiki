@@ -1,5 +1,5 @@
 ## Week 9 
-* To conclude all we have done in this project i decided to create a wiki that includes all the tasks completed by the group. For further information and more a detailed description on the tasks done and not done please check my personal submission. 
+* To conclude all we have done in this project i decided to create a wiki that includes all the tasks completed by the group and also part of their performance. For further information and more a detailed description on the tasks done and not done please check my personal submission. 
 So, the tasks done from the beginning of the project until now sorted by the name of the team member including mine are:
 
 **Kejsi Kostdhima(Me)**
@@ -24,6 +24,7 @@ So, the tasks done from the beginning of the project until now sorted by the nam
 6. Database code based on the ERD and RS.
 7. Regularly reporting his work adding wikies and participating in group meetings.
 8. Participated on meetings with the company.
+9. Gave his ideas and participated in group discussions.
 
 **Estia Gjyrdedi**
 1. State Diagrams(all)
@@ -33,13 +34,27 @@ So, the tasks done from the beginning of the project until now sorted by the nam
 5. Participated on design and idea consolidation.
 6. Regularly reporting her work adding wikies and participating in group meetings.
 7. Participated on meetings with the company.
-8. 
+8. Gave her ideas and participated in group discussions.
 
 **Deivi Hajdari**
 1. Data Flow Diagrams (all levels)
 2. Regularly reporting his work adding wikies and participating in group meetings.
 3. Participated on meetings with the company.
+4. Gave his ideas and participated in group discussions.
 
+**Marvis Fufi**
+1. Requirements Specifications Document. (Non functional Requirements)
+2. Component Diagram.
+3. Deployment Diagram.
+4. Regularly reporting his work adding wikies and participating in group meetings.
+5. Participated on meetings with the company.
+6. Gave his ideas and participated in group discussions.
+
+**Gersiol Salillari**
+1. 7 Activity Diagrams.
+2. Regularly reporting his work adding wikies and participating in group meetings.
+3. Participated on meetings with the company.
+4. Gave his ideas and participated in group discussions.
 
 ## Week 8
 * Due to my leader position i need to motivate the team and aim to increase collaboration and cooperation.
@@ -91,11 +106,32 @@ So, the tasks done from the beginning of the project until now sorted by the nam
 * After that the members had to search for existing similar pages than to edit the code to make it functional to our needs.
 * The frontend is what the user sees so it must be simple to use and also designed nice.
 ## Week 2
-* The main discussion of the week was the functionality of our program.
-* As a task from last week i assigned to each member to do a research for existing implementations for the functionalities disscused on the previous week.
-* We participated on the second group meeting where we also talked to the manager of the company we are working with, and each member as described explained the idea they wanted to implement and asked him if they need anything else specifically. Although we presented many ideas the manager took into consideration only 4 of them and requested some specific other features.
-* We created some basic idea about how this application will be organized and its functionalities.
-* The commitment stays in high levels. This second week, some important beginning steps were taken.
+We needed a detailed plan to follow so i decided these steps. The organization steps were as follows:
+1. Idealizing  
+
+After connecting with the company and gathering information I saw that some departments did not have a clear idea of what they want so the software development model I tried to implement follows Agile methodology because it needed to be flexible to costumer changes of requirements. So, we created an idea about what this process will be about. 
+
+2. Analysis 
+
+During the entire process of building our software I organized several meetings with the company to show the work done so far just to see if they need changes. In the same time, I managed to fill a requirement document with the help of my team mates Bashkim and Marvis where we analyzed all factors that influence our project and all the technical requirements. 
+
+3. Graphical Representation 
+
+Conceptualizing our idea by designing diagrams using Unified Modeling Language since we know that models are abstraction that show the essentials of a complex structure of a problem and tend to give a better understanding of the requirements and design. We represented our project by Activity Diagram, Use Case Diagram, Class, Object, Sequence etc. I supervised each one of them because it was necessary. 
+
+4. Programming 
+
+Since this is the most time-consuming phase I carefully divided the project into tasks so that everyone can decide which one, they do best and compromise in case of any collision. Due to lack of interest in this phase I decided to do some tutorials to share some essential knowledge that was missing from some of the members. This kind of motivation did not work that well and only half of the group was active. 
+
+5. Quality Check 
+
+This phase intends to test our product software in different cases to ensure there are no bugs or problems with the code. Of course, if we may finish our product. 
+
+6. Release  
+
+The first release will be followed by others if needed. The implementation of our product in the company will be the last step of development and can be followed by maintenance and support. 
+
+As I presented to the group the whole organizational idea I preserved with the plan. 
 
 ## Week 1 
 * Firstly we all did a meeting concerning the topic where members gave their opinions on the topics they have selected to present to the group. They gave a brief explanation on each. Some of the ideas were Netflix clone, Weather app, AI shopping app etc.
