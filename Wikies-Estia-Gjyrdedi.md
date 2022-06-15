@@ -1,5 +1,11 @@
+### Week 10
+As the final week, we gave the last touches to our project:
+1. I brought to final form my code 
+2. I reviewed and rearranged the state diagrams and DFD
+After all of this was finished, we prepared our Business Management System's Project book and disc.
+
 ### Week 9
-This week I finished the inventory page. All is left is connecting it with our website. I also contributed by helping our leader with the front-end.
+This week I finished the inventory page. All is left is connecting it with the rest of the project.
 
 ### Week 8
 This week we had an online meeting where we discussed the scheduling of our project. I decided to work on the inventory page of our website. I created the basic idea of my task with the help of the state diagram and started working by using html, css and javascript.
