@@ -52,9 +52,11 @@ So, the tasks done from the beginning of the project until now sorted by the nam
 1. Requirements Specifications Document. (Non functional Requirements)
 2. Component Diagram.
 3. Deployment Diagram.
-4. Regularly reporting his work adding wikies and participating in group meetings.
-5. Participated on meetings with the company.
-6. Gave his ideas and participated in group discussions.
+4. Transport page (frontend).
+5. Regularly reporting his work adding wikies and participating in group meetings.
+6. Participated on meetings with the company.
+7. Gave his ideas and participated in group discussions.
+
 
 **Gersiol Salillari**
 1. 7 Activity Diagrams.
