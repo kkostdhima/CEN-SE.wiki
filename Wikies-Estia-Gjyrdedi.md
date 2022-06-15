@@ -9,7 +9,7 @@ After all of this was finished, we prepared our Business Management System's Pro
 This week I finished the inventory page. All is left is connecting it with the rest of the project.
 
 ### Week 8
-This week we had an online meeting where we discussed the scheduling of our project. I decided to work on the inventory page of our website. I created the basic idea of my task with the help of the state diagram and started working by using html, css and javascript.
+This week we had an online meeting where we discussed the scheduling of our project. Our leader decided to use a new method this time, Open Paradigm. So I decided to work on the inventory page of our website. I created the basic idea of my task with the help of the state diagram and started working by using html, css and javascript.
 
 ### Week 7 
 This week’s task assigned by our leader was to work on the front-end. We worked and helped each other to get a better understanding of the task at hand. 
