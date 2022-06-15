@@ -1,3 +1,9 @@
+## Week 10
+Last remarks on our project:
+1. Reviewed Diagrams.
+2. Finished up as much as we have done with the code.
+3. Uploaded everything in GitHub.
+4. Prepared Business Management System's Project book and disc.
 ## Week 9 
 * To conclude all we have done in this project i decided to create a wiki that includes all the tasks completed by the group and also part of their performance. For further information and more a detailed description on the tasks done and not done please check my personal submission. 
 So, the tasks done from the beginning of the project until now sorted by the name of the team member including mine are:
