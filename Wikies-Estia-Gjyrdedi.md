@@ -1,6 +1,6 @@
 ### Week 10
 As the final week, we gave the last touches to our project:
-1. I brought to final form my code 
+1. I brought to final form my code and connected it with our website
 2. I reviewed and rearranged the state diagrams and DFD
 
 After all of this was finished, we prepared our Business Management System's Project book and disc.
