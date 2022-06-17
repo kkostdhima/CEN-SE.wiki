@@ -1,5 +1,5 @@
 ### Week 10
-We checked our diagrams to be sure we were good, and all other things right. 
+We checked our diagrams to be sure we were good, and all other things right. We uploaded everything in github. We printed the BMS System Book.
 
 ### Week 9
 We made a conclusion of all our work we have done.
