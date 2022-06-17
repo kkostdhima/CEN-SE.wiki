@@ -1,3 +1,18 @@
+### Week 10
+We checked our diagrams to be sure we were good, and all other things right. 
+
+### Week 9
+We made a conclusion of all our work we have done.
+Me as a member of group, I have worked on;
+1.Requirements Specifications(Non-functional)
+2. Deployment Diagram
+3. Component Diagram
+4. Transport Department Page
+
+### Week 8
+During the meeting of this week, We discussed about how we would organise on frontend and backend code.
+Our leader assigned me on working on frontend , the transport page.
+
 ### Week 7
 For this week, our leader assigned us to work on frontend.
 Based on week 5, we created a demo for our project but it still needs a lot of work to do.
